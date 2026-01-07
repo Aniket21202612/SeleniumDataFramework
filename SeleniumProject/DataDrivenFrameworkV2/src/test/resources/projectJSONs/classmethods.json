@@ -1,0 +1,30 @@
+{
+	"classdetails": [
+		{
+			"class": "testCasesrediffPortfolio.ManageSessionTest",
+			"methods": [
+				"doLogin",
+				"doLogOut"
+			]
+		},
+		{
+			"class": "testCasesrediffPortfolio.ManagePortfolioTest",
+			"methods": [
+				"createPortfolio",
+				"deletePortfolio",
+				"selectPortfolio"
+			]
+		},
+		{
+			"class": "testCasesrediffPortfolio.ManageStocksTest",
+			"methods": [
+				"modifyStock",
+				"verifyStockQuantity",
+				"verifytransactionHistory",
+				"addStockTest",
+				"verifyStockIsPresent",
+				"modifyStockTest"
+			]
+		}
+	]
+}

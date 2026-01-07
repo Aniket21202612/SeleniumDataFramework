@@ -1,0 +1,51 @@
+{
+	"testdata": [
+		{
+			"flag": "addfreshstock",
+			"data": [
+				{
+					"portfolioname": "Portfolio50",
+					"companyName": "HDFC Bank",
+					"selectionDate": "25-12-2025",
+					"stockQuantity": "200",
+					"stockPrice": "100",
+					"runmode": "Yes"
+				},
+				{
+					"portfolioname": "Portfolio50",
+					"companyName": "Kotak Mahindra Bank",
+					"selectionDate": "27-12-2025",
+					"stockQuantity": "200",
+					"stockPrice": "600",
+					"runmode": "Yes"
+				}
+			]
+		},
+		{
+			"flag": "sellExistingStock",
+			"data": [
+				{
+					"portfolioname": "Portfolio50",
+					"companyName": "HDFC Bank",
+					"selectionDate": "25-12-2025",
+					"stockQuantity": "200",
+					"stockPrice": "100",
+					"runmode": "Yes"
+				}
+			]
+		},
+		{
+			"flag": "addExistingStock",
+			"data": [
+				{
+					"portfolioname": "Portfolio50",
+					"companyName": "HDFC Bank",
+					"selectionDate": "21-07-2025",
+					"stockQuantity": "100",
+					"stockPrice": "100",
+					"runmode": "Yes"
+				}
+			]
+		}
+	]
+}

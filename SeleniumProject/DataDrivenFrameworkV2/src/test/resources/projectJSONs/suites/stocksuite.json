@@ -1,0 +1,79 @@
+{
+	
+	"testcases": [
+		{
+			"name": "AddStock Test",
+			"parameternames": [
+				"action"
+			],
+			"executions": [
+				{
+					"runmode": "Yes",
+					"executionname": "Add Stocks in Portfolio",
+					"dataflag": "addfreshStock",
+					"parametervalues": [
+						"addStock"
+					],
+					"methods": [
+						"doLogin",
+						"selectPortfolio",
+						"addStockTest",
+						"verifyStockIsPresent",
+						"verifyStockQuantity",
+						"verifytransactionHistory"
+					]
+				}
+			]
+		},
+		{
+			
+			"parameternames": [
+				"action"
+			],
+			"executions": [
+				{
+					"runmode": "Yes",
+					"executionname": "Sell Stocks in Portfolio",
+					"dataflag": "SellExitingStock",
+					"parametervalues": [
+						"sellStock"
+					],
+					"methods": [
+						"doLogin",
+						"selectPortfolio",
+						"verifyStockIsPresent",
+						"modifyStock",
+						"verifyStockIsPresent",
+						"verifyStockQuantity",
+						"verifytransactionHistory"
+					]
+				}
+			]
+		},
+		{
+			
+			"parameternames": [
+				"action"
+			],
+			"executions": [
+				{
+					"runmode": "Yes",
+					"executionname": "Add Stocks in existying Company in Portfolio",
+					"dataflag": "AddExitingStock",
+					"parametervalues": [
+						"addStock"
+					],
+					"methods": [
+						"doLogin",
+						"selectPortfolio",
+						"verifyStockIsPresent",
+						"modifyStock",
+						"verifyStockIsPresent",
+						"verifyStockQuantity",
+						"verifytransactionHistory"
+					]
+				}
+			]
+		}
+	]
+}
